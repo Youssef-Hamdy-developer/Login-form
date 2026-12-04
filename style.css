@@ -1,0 +1,94 @@
+:root {
+  --border-color: rgba(255, 255, 255, 0.9);
+}
+
+*,
+*::after,
+*::before {
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+body {
+  background-image: url(images/wallpaperflare.com_wallpaper.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100dvh;
+}
+
+.card {
+  background-color: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(12px);
+  padding: 2.5rem;
+  margin: 200px auto;
+  border: 1px solid var(--border-color);
+  border-radius: 1rem;
+  width: 400px;
+  color: white;
+  text-align: center;
+}
+
+.card form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.card input {
+  padding: 15px;
+  width: 100%;
+  border-radius: 30px;
+  border: 1px solid var(--border-color);
+  background-color: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(12px);
+}
+
+.card input::placeholder {
+  color: var(--border-color);
+}
+
+.card h2 {
+  margin: 0 0 2rem;
+}
+
+.card .mid-inputs {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.mid-inputs .check {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--border-color);
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.check #checkbox {
+  backdrop-filter: none;
+  cursor: pointer;
+}
+
+.card input[type="submit"] {
+  background-color: var(--border-color);
+  font-weight: bold;
+  cursor: pointer;
+  transition: .5s;
+}
+
+.card input[type="submit"]:hover {
+    background-color: transparent;
+    color: white;
+}
+
+a {
+  text-decoration: none;
+  color: var(--border-color);
+}
+
+.card p {
+  color: rgba(255, 255, 255, 0.7);
+}
